@@ -1,0 +1,17 @@
+{
+  "usuario": "seu_nome",
+  "pontos_totais": 0,
+  "nivel_atual": 1,
+  "streak_dias": 0,
+  "ultima_data_estudo": null,
+  "estatisticas_por_tema": {},
+  "historico_revisoes": [
+    {
+      "data": "2024-01-01",
+      "tema": "Lei de Improbidade Administrativa",
+      "acertos": 0,
+      "erros": 0,
+      "pontos_ganhos": 0
+    }
+  ]
+}
