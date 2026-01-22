@@ -1,0 +1,35 @@
+{
+  "pontos": {
+    "acerto": 10,
+    "erro": 2,
+    "revisao_extra": 5
+  },
+  "streak_bonus": {
+    "3_dias": 15,
+    "7_dias": 40,
+    "14_dias": 100
+  },
+  "niveis": [
+    {"nivel": 1, "min_pontos": 0, "nome": "Iniciante"},
+    {"nivel": 2, "min_pontos": 200, "nome": "Constante"},
+    {"nivel": 3, "min_pontos": 500, "nome": "Estrategista"},
+    {"nivel": 4, "min_pontos": 1000, "nome": "Mestre"}
+  ],
+  "badges": [
+    {
+      "id": "tema-10",
+      "descricao": "Revisou 10 cards do mesmo tema",
+      "criterio": "contagem_tema>=10"
+    },
+    {
+      "id": "semana-perfeita",
+      "descricao": "7 dias seguidos estudando",
+      "criterio": "streak>=7"
+    },
+    {
+      "id": "50-cards",
+      "descricao": "Respondeu 50 cards no total",
+      "criterio": "total_cards>=50"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Flashcard",
+  "type": "object",
+  "required": [
+    "id",
+    "tema",
+    "tipo",
+    "pergunta",
+    "resposta_correta",
+    "explicacao",
+    "nivel",
+    "tags"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Identificador único do card (ex.: LIA-ART3-001)"
+    },
+    "tema": {
+      "type": "string",
+      "description": "Tema principal"
+    },
+    "artigo": {
+      "type": ["string", "null"],
+      "description": "Referência legal, se aplicável"
+    },
+    "tipo": {
+      "type": "string",
+      "enum": ["conceitual", "caso_pratico", "verdadeiro_falso", "multipla_escolha", "resumo"],
+      "description": "Tipo de card"
+    },
+    "pergunta": {
+      "type": "string",
+      "description": "Enunciado da pergunta"
+    },
+    "resposta_correta": {
+      "type": "string",
+      "description": "Resposta correta e objetiva"
+    },
+    "explicacao": {
+      "type": "string",
+      "description": "Justificativa/resumo"
+    },
+    "nivel": {
+      "type": "string",
+      "enum": ["facil", "medio", "dificil"],
+      "description": "Nível de dificuldade"
+    },
+    "tags": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Palavras-chave para filtragem"
+    }
+  }
+}
